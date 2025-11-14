@@ -1,0 +1,81 @@
+/* Umumiy body */
+body {
+    background-color: #1e1e1e; /* CMD / terminal qattiq qora fon */
+    color: #d4d4d4;           /* Terminal matn rangi */
+    font-family: "Consolas", "Courier New", monospace; /* Monospace font */
+    padding: 20px;
+}
+
+/* Card uslubi */
+.card {
+    background-color: #252526; /* CMD qoshimcha qorong'u card */
+    border: 1px solid #333;    /* Qalin terminal chiziq */
+    box-shadow: none;           /* CMDda soya yo'q */
+}
+
+/* Input va textarea */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+input[type="file"] {
+    background-color: #1e1e1e; 
+    color: #d4d4d4;
+    border: 1px solid #3c3c3c;
+    padding: 5px 10px;
+    font-family: "Consolas", monospace;
+    border-radius: 0;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #0a84ff; /* Fokusdagi inputni CMDda ko‘rinadigan qilib */
+}
+
+/* Buttons */
+button, .btn {
+    background-color: #0a84ff;
+    color: #fff;
+    border: none;
+    border-radius: 0;
+    padding: 5px 15px;
+    font-family: "Consolas", monospace;
+}
+
+button:hover, .btn:hover {
+    background-color: #0050a0;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Consolas", monospace;
+    color: #d4d4d4;
+}
+
+th, td {
+    border: 1px solid #3c3c3c;
+    padding: 5px;
+}
+
+th {
+    background-color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #0a0a0a;
+}
+
+/* Profil rasm */
+img {
+    border: 1px solid #3c3c3c;
+    padding: 1px;
+}
+
+/* Scrollable output */
+.card-body, .list-group {
+    max-height: 300px;
+    overflow-y: auto;
+}
